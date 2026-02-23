@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      * { font-family: sans-serif;}
+    </style>
+  </head>
+  <body>
+    <h2>🏰 Hogwarts Dashboard 🏰</h2>
+    <form id="studentForm">
+      Name:
+      <input type="text" id="txtName" required />
+      House:
+      <select id="selHouse">
+        <option value="Gryffindor">Gryffindor</option>
+        <option value="Slytherin">Slytherin</option>
+        <option value="Ravenclaw">Ravenclaw</option>
+        <option value="Hufflepuff">Hufflepuff</option>
+      </select>
+      Score:
+      <input type="number" id="txtScore" required />
+    </form>
+
+    <br />
+    <button id="btnAdd">Add Student</button>
+    <button id="btnLoad">Load Students</button>
+    <button id="btnClear">Clear</button>
+
+    <div id="studentList"></div>
+    <p id="total">Total Points: 0</p>
+    <script src="script.js"></script>
+  </body>
+</html>
